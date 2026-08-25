@@ -1,0 +1,25 @@
+simulation: true          # true = mock instruments (no hardware needed), false = real VISA instruments
+
+instruments:
+  ac_source:
+    resource: "ASRL13::INSTR"
+
+  power_meter:
+    resource: "TCPIP0::192.168.0.100::inst0::INSTR"
+    voltage_range: 300      # V - fixed voltage range to avoid NaN readings
+    current_range: 5        # A - fixed current range
+    update_rate: "100ms"    # meter internal sampling rate
+
+logging:
+  interval_ms: 100          # how often samples are written to CSV
+
+markets:
+  US: { voltage: 120, frequency: 60 }
+  EU: { voltage: 230, frequency: 50 }
+  JP-50HZ: { voltage: 100, frequency: 50 }
+  JP-60HZ: { voltage: 100, frequency: 60 }
+  UK: { voltage: 230, frequency: 50 }
+  CN: { voltage: 220, frequency: 50 }
+  AU: { voltage: 230, frequency: 50 }
+  IN: { voltage: 230, frequency: 50 }
+  KR: { voltage: 220, frequency: 60 }

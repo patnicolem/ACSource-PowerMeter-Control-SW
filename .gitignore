@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+.venv64/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# PyInstaller output
+build/
+dist/
+*.manifest
+
+# Measurement data logs
+log_*.csv
+*.csv
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
